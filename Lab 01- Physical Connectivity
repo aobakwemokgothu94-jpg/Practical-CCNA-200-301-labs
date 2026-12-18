@@ -1,0 +1,36 @@
+CCNA (200-301) Lab 01: Physical Connectivity & Host Provisioning
+
+
+📌 Overview
+
+This lab demonstrates fundamental Layer 1 (Physical Layer) Ethernet connectivity by provisioning a new workstation (Sandra) onto an existing local area network (LAN) switch (SW1).
+
+🎯 Lab Objectives
+
+• Identify available access ports on a Layer 2 network switch (SW1).
+• Establish a physical Ethernet connection between an end host (Sandra) and the access switch.
+• Verify active link status (up/up) across connected LAN devices.
+
+🖥️ Network Topology & Connections
+
+
+Device	Interface	Connected To	Remote Interface	Status
+Marc
+	FastEthernet0	SW1	FastEthernet0/1	Active (up/up)
+Lea
+	FastEthernet0	SW1	FastEthernet0/2	Active (up/up)
+Sandra
+	FastEthernet0	SW1	FastEthernet0/3	Active (up/up)
+
+
+🛠️ Execution Steps
+
+1. Inspected SW1 interfaces to confirm existing connections (f0/1 connected to Marc and f0/2 connected to Lea).
+2. Selected the next available switchport (FastEthernet0/3) on SW1.
+3. Connected the Ethernet cable from SW1 (f0/3) to the network interface card (FastEthernet0) on Sandra's PC.
+4. Confirmed physical link activation and verified completion of the lab objective.
+
+✅ Key Takeaways
+
+• End hosts (PCs) connect to switch access ports using straight-through Ethernet cabling (handled automatically via Auto-MDIX on modern switches).
+• Layer 1 link establishment is the prerequisite step before Layer 2 switching (MAC address learning) and Layer 3 IP communication can occur.
